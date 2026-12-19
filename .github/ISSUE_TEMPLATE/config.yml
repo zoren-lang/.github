@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Discussions
+    url: https://github.com/zoren-lang/zoren/discussions
+    about: Questions and ideas
+  - name: Website
+    url: https://zoren-lang.github.io/zoren/
+    about: Docs and examples
