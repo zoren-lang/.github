@@ -34,13 +34,13 @@ Most languages make you choose: easy to write **or** fast and safe to run. Zoren
 
 ## Quickstart
 
-```python
-# hello.zoren
-fn main() {
-    let name = "world"
-    print("Hello, " + name + " — from Zoren")
-}
+```zoren
+// hello.zor
+bind name = "world"
+post("Hello {name} — from Zoren")
 ```
+
+Run it: `zoren run hello.zor`
 
 ```bash
 git clone https://github.com/zoren-lang/zoren.git
