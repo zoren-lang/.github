@@ -71,9 +71,20 @@ cd zoren
 | X (founder) | https://x.com/miketech_z |
 | Reddit | https://www.reddit.com/r/devtopic/ |
 
-## Contributing
+## 🤝 Contribute — feel free, through everything
 
-Contributions are welcome — bug reports, examples, docs and code. Start with [CONTRIBUTING](https://github.com/zoren-lang/.github/blob/main/CONTRIBUTING.md), pick an issue, and say hello in Discussions. Please follow our [Code of Conduct](https://github.com/zoren-lang/.github/blob/main/CODE_OF_CONDUCT.md). Security issues: see [SECURITY](https://github.com/zoren-lang/.github/blob/main/SECURITY.md) — please don't open a public issue for vulnerabilities.
+**Feel free to contribute through everything — PRs, feedback, issues, discussions, examples, and docs. Every contribution counts, big or small: a typo fix, a bug report, an idea, or a whole new feature.**
+
+| Way | Where |
+|---|---|
+| 🔀 Pull requests | [zoren](https://github.com/zoren-lang/zoren/pulls) · [examples](https://github.com/zoren-lang/examples/pulls) · [awesome-zoren](https://github.com/zoren-lang/awesome-zoren/pulls) |
+| 🐛 Issues (bugs, features, questions) | [Open an issue](https://github.com/zoren-lang/zoren/issues) |
+| 💬 Discussions & feedback | [Join Discussions](https://github.com/zoren-lang/zoren/discussions) |
+| 📚 Examples | [Add an example](https://github.com/zoren-lang/examples) — one concept per file |
+| 📖 Docs | Improve docs in [zoren](https://github.com/zoren-lang/zoren) or suggest fixes via an issue |
+| ⭐ Feedback of any kind | Try Zoren, tell us what worked and what broke |
+
+New here? Start with [CONTRIBUTING](https://github.com/zoren-lang/.github/blob/main/CONTRIBUTING.md), pick a good first issue, and say hello in Discussions. Please follow our [Code of Conduct](https://github.com/zoren-lang/.github/blob/main/CODE_OF_CONDUCT.md). Security issues: see [SECURITY](https://github.com/zoren-lang/.github/blob/main/SECURITY.md) — please don't open a public issue for vulnerabilities.
 
 ## Sponsor
 
