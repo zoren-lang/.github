@@ -1,0 +1,18 @@
+name: Bug report
+description: Something in Zoren is broken
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: {label: What happened?, description: Expected vs actual}
+    validations: {required: true}
+  - type: textarea
+    id: repro
+    attributes: {label: Minimal reproduction, description: Smallest Zoren code that triggers it}
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes: {label: Zoren version / commit, placeholder: "e.g. master @ abc123"}
+  - type: input
+    id: os
+    attributes: {label: OS and architecture, placeholder: "e.g. Linux AArch64"}
